@@ -25,7 +25,8 @@
 - [项目页](../projects.html)保留了[原站](https://github.com/Froot-NetSys/frootlab.cs.umd.edu/blob/85f8950edf17bdee1b74acc817eff33b5e95a758/projects.html)六个研究方向的长文，以及 R2CC 和 Faultline 的项目介绍。DMXLab 与 ProjectASAP 的短介绍经过压缩改写，B、C、D 共用这两段。
 - B 首页的[网络图](network.js)由 Codex 用 SVG 绘制。五条路径链接到论文库中的五个分类。一篇论文可属于多个分类。曲线、颜色、宽度和位置仅用于视觉区分，无流量、篇数或排名含义。
 - D 研究页按首页的四个方向展示近期论文。每个方向按论文库的第一分类选取最近三篇，同年沿用原顺序。“Networks and measurement”合并 Network Telemetry 和 Programmable Networks。进入完整分类时会包含使用该分类作为次要标签的论文。
-- [团队](../team.html)和[新闻](../news.html)的人员信息及新闻事件来自原仓库，页面重新编排。招募 PDF 和成员照片沿用原文件。
+- [团队](../team.html)和[新闻](../news.html)的人员信息及新闻事件来自原仓库，页面重新编排。招募 PDF 和大部分成员照片沿用原文件。
+- [Wei Wang](https://wweione.github.io/) 和 [Yibo Zhao](https://zhaoyboo.github.io/) 的照片分别取自 [Wei 的主页头像](https://wweione.github.io/images/profile.jpg)和 [Yibo 的主页头像](https://zhaoyboo.github.io/images/profile.jpg)，图片保存在仓库的 `assets/img/team/` 目录中。
 
 ## 外部素材与新绘图形
 
