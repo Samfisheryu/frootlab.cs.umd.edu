@@ -84,3 +84,30 @@ footer p { margin-top: .6rem; }
   .heading a { font-size: .87rem; }
   .portraits { grid-template-columns: repeat(2,1fr); }
 }
+
+/* D keeps the homepage quiet. The small braid links to the full subject index. */
+.hybrid h1 a, .hybrid h1 a:hover { text-decoration: none; color: inherit; }
+.hybrid .intro {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) max-content;
+  align-items: center;
+  gap: 1.3rem 1rem;
+}
+.hybrid .intro p { grid-column: 1 / -1; text-wrap: balance; }
+.hybrid .intro div { margin: 0; }
+.research-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  text-decoration: none;
+  font-weight: 500;
+  color: var(--red);
+}
+.research-link:hover { text-decoration: underline; }
+.hybrid #join p { max-width: 62ch; line-height: 1.55; }
+.hybrid #join a { margin-right: 1rem; }
+@media(max-width: 845px) {
+  .hybrid .intro { grid-template-columns: 1fr; gap: 1rem; }
+  .research-link { justify-self: start; }
+  .research-link svg { width: 35px; }
+}

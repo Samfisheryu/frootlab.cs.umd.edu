@@ -12,10 +12,11 @@
 <body>
   <header>
     <a href="#all" class="back">总览</a>
-    <nav aria-label="切换首页">
+    <nav aria-label="切换设计">
       <a href="#journal">A <span>学刊</span></a>
       <a href="#network">B <span>网络</span></a>
       <a href="#campus">C <span>校园</span></a>
+      <a href="#hybrid">D <span>融合</span></a>
       <a href="#previous">上一版</a>
     </nav>
     <div>
@@ -26,7 +27,7 @@
   <main>
     <section id="overview">
       <h1>FROOT Lab</h1>
-      <p>进入项目、论文、成员或新闻页后，可用顶部的 B 和 C 对照同一页。</p>
+      <p>在研究、论文、成员和新闻页，可以用顶部的 B、C、D 切换设计，对照同一页。</p>
       <div class="options">
         <a href="network.html" data-view="network">
           <h2>B &nbsp; 网络实验</h2>
@@ -38,10 +39,15 @@
           <img src="previews/campus.webp" alt="红色字标，Iribe Center 彩色摄影和研究目录" width="1440" height="960">
           <p>展开研究方向，查看相关项目和论文。</p>
         </a>
+        <a href="../projects.html?study=hybrid" data-view="research">
+          <h2>D &nbsp; 校园与网络</h2>
+          <img src="previews/research.webp" alt="D 版研究页，彩色网络路径连接五个论文主题" width="1440" height="960">
+          <p>直接进入研究页，沿彩色路径浏览各方向的论文。</p>
+        </a>
       </div>
-      <p class="note">两版共用同一份实验室资料。顶部仍可打开 A 版与上一版。</p>
+      <p class="note">D 版沿用 C 的彩色校园摄影，动态网络图只出现在研究页。<a href="hybrid.html" data-view="hybrid">从 D 版首页开始 →</a></p>
     </section>
-    <iframe id="preview" title="FROOT Lab 首页预览" hidden></iframe>
+    <iframe id="preview" title="FROOT Lab 设计预览" hidden></iframe>
   </main>
 </body>
 </html>

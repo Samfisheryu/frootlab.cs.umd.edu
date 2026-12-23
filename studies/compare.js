@@ -2,21 +2,23 @@ const overview = document.querySelector('#overview');
 const preview = document.querySelector('#preview');
 const openLink = document.querySelector('#open');
 const sizeButton = document.querySelector('#size');
-const pages = { journal: 'journal.html', network: 'network.html', campus: 'campus.html', previous: '../index.html' };
+const pages = { journal: 'journal.html', network: 'network.html', campus: 'campus.html',
+  hybrid: 'hybrid.html', research: '../projects.html?study=hybrid', previous: '../index.html' };
 
 function changeView() {
   const key = location.hash.slice(1);
   const valid = Object.hasOwn(pages, key);
+  const tab = key === 'research' ? '#hybrid' : location.hash;
   overview.hidden = valid;
   preview.hidden = openLink.hidden = !valid;
   document.querySelectorAll('header a[href^="#"]').forEach(link => {
-    if (link.hash === (valid ? location.hash : '#all')) link.setAttribute('aria-current', 'page');
+    if (link.hash === (valid ? tab : '#all')) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
   if (valid) {
     let next = pages[key];
     const current = preview.contentDocument?.URL;
-    if (current && ['network','campus'].includes(key)) {
+    if (current && ['network', 'campus', 'hybrid'].includes(key)) {
       const url = new URL(current);
       if (url.origin === location.origin && url.searchParams.has('study')) {
         url.searchParams.set('study', key);

@@ -19,17 +19,18 @@ header :is(a:hover,button:hover,[aria-current],[aria-pressed=true]) { color: #ff
 #overview { max-width: 1660px; margin: 0 auto; padding: min(4.2vh,4rem) 3vw; }
 h1 { font-size: clamp(2.2rem, 3.5vw, 4rem); font-weight: 570; line-height: 1.1; letter-spacing: -.055em; }
 p { color: #555658; line-height: 1.6; margin: .8rem 0 0; font-size: .99rem; }
-.options { display: grid; grid-template-columns: repeat(2,1fr); gap: 2vw; margin: clamp(1.5rem,4vh,3.2rem) 0; }
+.options { display: grid; grid-template-columns: repeat(3,1fr); gap: 2vw; margin: clamp(1.5rem,4vh,3.2rem) 0; }
 .options a { display: block; text-decoration: none; }
 .options a:hover h2 { text-decoration: underline; text-underline-offset: .26em; }
 h2 { font-size: 1.15rem; font-weight: 580; margin: 0 0 1rem; }
 img { width: 100%; height: auto; }
 .options a:hover img { outline: 2px solid #222; outline-offset: 3px; }
-.note { font-size: .86rem; }
+.note { font-size: .94rem; }
+.note a { display: inline-block; color: #922412; }
 iframe { width: 100%; height: calc(100dvh - 46px); border: none; background: white; margin: auto; }
 iframe:not([hidden]) { display: block; }
 .mobile iframe { max-width: 390px; }
-.mobile .options { margin-top: 1.4rem; grid-template-columns: repeat(2, min(36vw, 32vh)); justify-content: center; gap: 4vw; }
+.mobile .options { margin-top: 1.4rem; grid-template-columns: repeat(3, min(28vw, 32vh)); justify-content: center; gap: 4vw; }
 .mobile #overview { padding-top: 1.6rem; }
 .mobile h1 { font-size: 2.1rem; }
 @media(max-width:900px) {
@@ -42,4 +43,8 @@ iframe:not([hidden]) { display: block; }
   header { gap: 4vw; font-size: 13px; }
   nav { gap: 4.5vw; }
   header a { padding: .55rem .2rem; }
+}
+@media(max-width:410px) {
+  header, nav { gap: 2.7vw; font-size: 12px; }
+  header a { padding-inline: .14rem; }
 }

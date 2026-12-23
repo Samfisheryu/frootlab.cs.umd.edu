@@ -1,10 +1,12 @@
 // Keep each preview on its own design without copying the four content pages.
 (() => {
   const study = new URLSearchParams(location.search).get('study');
-  if (study !== 'network' && study !== 'campus') return;
-  const campus = study === 'campus';
+  if (!['network', 'campus', 'hybrid'].includes(study)) return;
+  const hybrid = study === 'hybrid';
+  const campus = study === 'campus' || hybrid;
   const root = document.documentElement;
   root.dataset.study = study;
+  if (campus) root.classList.add('campus-layout');
   document.querySelector('meta[name=color-scheme]').content = campus ? 'light' : 'dark';
   const style = document.createElement('link');
   style.rel = 'stylesheet';
@@ -16,7 +18,7 @@
   const nav = document.createElement('nav');
   nav.setAttribute('aria-label', 'Lab');
   for (const [path, label] of [
-    ['projects.html', 'Projects'], ['publications.html', campus ? 'Publications' : 'Papers'],
+    ['projects.html', hybrid ? 'Research' : 'Projects'], ['publications.html', campus ? 'Publications' : 'Papers'],
     ['team.html', 'People'], ['news.html', 'News'], [home + '#join', 'Join us']
   ]) {
     const link = document.createElement('a');
@@ -43,6 +45,24 @@
     header.append(school);
   }
   header.append(nav);
+  if (hybrid) {
+    const github = document.createElement('a');
+    github.href = 'https://github.com/Froot-NetSys';
+    github.textContent = 'GitHub';
+    github.className = 'github';
+    header.append(github);
+
+    const diagram = document.querySelector('#research-index');
+    if (diagram) {
+      document.title = 'Research | FROOT Lab';
+      const heading = document.querySelector('main h1');
+      heading.textContent = 'Research';
+      heading.after(diagram.content.cloneNode(true));
+      const script = document.createElement('script');
+      script.src = 'studies/network.js';
+      document.head.append(script);
+    }
+  }
 
   for (const link of document.querySelectorAll('a[href]')) {
     const path = link.getAttribute('href');
