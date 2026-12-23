@@ -17,10 +17,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/home-dark.webp">
-  <img src=".github/readme/home-light.webp" alt="The FROOT Lab home page: the headline &quot;Scalable Systems, Verifiable Intelligence&quot; beside the Lab Highlights panel." width="100%">
+  <img src=".github/readme/home-light.webp" alt="The FROOT Lab home page shows the lab’s research focus beside a network illustration of the berry logo." width="100%">
 </picture>
 
-<p align="center"><sub>The home page follows the reader's light or dark setting, and so does this screenshot.</sub></p>
+<p align="center"><sub>The home page follows the reader's light or dark setting, and so does this screenshot. <a href=".github/readme/home-mobile.webp">Mobile preview</a></sub></p>
 
 ## Contents
 
@@ -62,7 +62,7 @@ Then open <http://localhost:8000>. The Publications page fetches its `.bib` file
 
 | Path | What it is |
 |---|---|
-| `index.html` | Home page: hero, about, news, projects, publications, join and sponsors |
+| `index.html` | Home page with news, research areas, papers, projects, recruiting and sponsors |
 | `news.html` | Full news history, plus pinned LinkedIn posts |
 | `projects.html` | Open-source projects and research thrusts |
 | `publications.html` | Publications page shell; the list itself is rendered from the `.bib` file |
@@ -71,6 +71,8 @@ Then open <http://localhost:8000>. The Publications page fetches its `.bib` file
 | `assets/js/theme.js` | Mobile menu toggle and the dark mode toggle |
 | `assets/js/publications.js` | BibTeX reader and renderer for `publications.html`, with search and filters |
 | `assets/data/publications.bib` | Every publication, one BibTeX entry each. Edit this file, not the HTML |
+| `assets/fonts/` | DM Sans variable font and its SIL Open Font License |
+| `assets/img/berry-network.webp` | Home page illustration based on the lab’s berry mark |
 | `assets/img/logo/` | Logo system; [its README](assets/img/logo/README.md) covers variants and usage |
 | `assets/img/publications/` | Publication thumbnails; see [its README](assets/img/publications/README.md) |
 | `assets/img/team/`, `assets/img/sponsors/` | Team photos and sponsor logos |
@@ -140,20 +142,14 @@ The citation key becomes the entry's anchor, e.g. `publications.html#r2cc`. A fi
 In `news.html`, add a line at the top of the current year's list (newest first):
 
 ```html
-<li><span class="news-date">July 2026</span> <span class="news-text">&mdash; <a href="publications.html#r2cc">R2CC</a> to appear in NSDI '27. Congrats to the team!</span></li>
+<li><span class="news-date">July 2026</span> <span class="news-text"><a href="publications.html#r2cc">R2CC</a> to appear in NSDI '27. Congrats to the team!</span></li>
 ```
 
-The home page's **Lab News** section keeps only the three most recent items. To add one there, replace the oldest card in `index.html`:
+Keep the three most recent items in the `headlines` list in `index.html`. Link to a paper or give the corresponding item in `news.html` a unique ID and link to it, for example `news.html#career`.
 
 ```html
-<article class="card">
-  <span class="news-date">July 2026</span>
-  <h3><a class="card-link" href="news.html">R2CC accepted to NSDI '27</a></h3>
-  <p>Congrats to Wei, Nengneng, Sixian, and the team!</p>
-</article>
+<li><time datetime="2026-07">July 2026</time><a href="publications.html#r2cc">R2CC accepted to NSDI ’27</a></li>
 ```
-
-The `card-link` class makes the whole card clickable through its heading link. Use it on exactly one link per card.
 
 ### Add a team member
 
@@ -182,7 +178,7 @@ On LinkedIn, open the post's **…** menu, choose **Embed this post** and copy t
 
 ### After changing CSS or JavaScript
 
-Every page loads the shared files with a version query, e.g. `style.css?v=20261120`. When you change `style.css`, `theme.js` or `publications.js`, update that query to the current date in all five pages. Otherwise returning visitors keep the cached old file.
+Every page loads the shared files with a version query, e.g. `style.css?v=20261223`. When you change `style.css`, `theme.js` or `publications.js`, update that query to the current date in all five pages. Otherwise returning visitors keep the cached old file.
 
 <p align="right"><a href="#readme-top">Back to top</a></p>
 

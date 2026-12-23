@@ -11,7 +11,7 @@ earlier cross bottony node, so the Crossland arms no longer appear.
 | File | Use |
 |---|---|
 | `frootlab-primary.svg` | Default lockup, with the descriptor line. About pages, print, slide title cards. |
-| `frootlab-compact.svg` | Site header. Same lockup, descriptor removed. |
+| `frootlab-compact.svg` | Compact lockup without a descriptor. The site header uses an inline version set in DM Sans with theme-aware colors. |
 | `frootlab-stacked.svg` | Centred, node on top. Footers, posters, square placements. |
 | `frootlab-mono.svg` | One ink. Grayscale print, fax-grade reproduction, embroidery, engraving. |
 | `frootlab-reversed.svg` | Dark backgrounds. Transparent background, so it looks blank in a white viewer — that's expected. |
@@ -68,9 +68,8 @@ Never scale the wordmark and the rule independently.
 | Ink | `#0F172A` |
 | Descriptor gray | `#64748B` |
 
-These match the site's `--sl-primary`, `--sl-accent`, `--sl-ink`, and
-`--sl-text-muted` tokens in `assets/css/style.css`. The bars and cross keep the
-Maryland flag geometry; only the colors changed.
+These values apply to the standalone files. The inline header uses the site's
+`--sl-primary`, `--sl-accent`, and `--sl-text` tokens for contrast in both themes.
 
 On a dark background the ink has to flip to white, which is what
 `frootlab-reversed.svg` does. If you'd rather the lockup follow the surrounding

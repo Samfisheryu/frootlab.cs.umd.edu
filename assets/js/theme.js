@@ -3,10 +3,30 @@
   var nav = document.getElementById('primary-nav');
 
   if (menuButton && nav) {
+    function closeMenu() {
+      nav.classList.remove('is-open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }
+
     menuButton.addEventListener('click', function () {
       var isOpen = nav.classList.toggle('is-open');
       menuButton.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
+
+    // Also close for in-page links, including the home page's Join link.
+    document.addEventListener('click', function (event) {
+      if (!menuButton.contains(event.target)) closeMenu();
+    });
+    document.addEventListener('focusin', function (event) {
+      if (!nav.contains(event.target) && event.target !== menuButton) closeMenu();
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+        closeMenu();
+        menuButton.focus();
+      }
+    });
+    window.matchMedia('(max-width: 920px)').addEventListener('change', closeMenu);
   }
 })();
 
