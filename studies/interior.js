@@ -17,10 +17,15 @@
   const header = document.querySelector('.site-header');
   const nav = document.createElement('nav');
   nav.setAttribute('aria-label', 'Lab');
-  for (const [path, label] of [
+  const items = [
     ['projects.html', hybrid ? 'Research' : 'Projects'], ['publications.html', campus ? 'Publications' : 'Papers'],
-    ['team.html', 'People'], ['news.html', 'News'], [home + '#join', 'Join us']
-  ]) {
+    ['team.html', 'People']
+  ];
+  const news = ['news.html', 'News'];
+  if (study === 'campus') items.push(news);
+  else items.unshift(news);
+  items.push([home + '#join', 'Join us']);
+  for (const [path, label] of items) {
     const link = document.createElement('a');
     link.href = path;
     link.textContent = label;

@@ -35,7 +35,7 @@ figure svg:has(#lanes:empty) { display: none; }
 }
 @keyframes transmit { to { stroke-dashoffset: -60; } }
 figcaption, section { display: grid; grid-template-columns: 23% 1fr; align-items: start; }
-figcaption { margin-top: 2.4rem; margin-bottom: clamp(4rem, 5.5vw, 6rem); }
+figcaption { margin-top: 2.4rem; margin-bottom: clamp(3rem, 4.2vw, 5rem); }
 figcaption > span, time, article p, footer { color: var(--sky); }
 .topics { gap: .5rem 1.1rem; flex-wrap: wrap; }
 .topics a { display: flex; align-items: center; gap: .6em; }
@@ -49,6 +49,7 @@ article { display: grid; grid-template-columns: 1fr max-content; align-items: ba
 #work article a, time { text-align: right; }
 article + article, .archive { margin-top: 2.6rem; }
 .archive { display: inline-block; }
+#updates article + article, #updates .archive { margin-top: 1.6rem; }
 h3 a { text-decoration: none; }
 #join p { max-width: 60ch; font-size: 1.15rem; }
 #join p + p { margin-top: 1rem; }
@@ -89,5 +90,5 @@ footer { padding-bottom: 2.5rem; }
   .statement p { font-size: clamp(1.85rem, 5.95vh, 3.45vw); }
   figure { margin-top: 4vh; }
   figure svg { height: clamp(13rem, 42vh, 26.4vw); }
-  figcaption { margin-top: 3.5vh; margin-bottom: 7vh; }
+  figcaption { margin-top: 3.5vh; margin-bottom: 5vh; }
 }

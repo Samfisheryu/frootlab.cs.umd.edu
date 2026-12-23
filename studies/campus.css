@@ -90,3 +90,18 @@ footer p { margin-top: .6rem; }
 .hybrid .intro p { text-wrap: balance; }
 .hybrid #join p { max-width: 62ch; line-height: 1.55; }
 .hybrid #join a { margin-right: 1rem; }
+.linkedin { margin-top: clamp(2rem, 3vw, 3rem); }
+.linkedin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1.25rem;
+  margin-top: 1.4rem;
+}
+.linkedin-slot iframe { display: block; width: 100%; max-width: 504px; margin-inline: auto; border: 0; }
+.linkedin-slot { container-type: inline-size; }
+@container (max-width: 420px) {
+  .linkedin-slot iframe[height="578"] { height: 624px; }
+}
+@container (max-width: 340px) {
+  .linkedin-slot iframe[height="578"] { height: 705px; }
+}

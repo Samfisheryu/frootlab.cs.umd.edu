@@ -28,6 +28,8 @@
 - [团队](../team.html)和[新闻](../news.html)的人员信息及新闻事件来自原仓库，页面重新编排。招募 PDF 和大部分成员照片沿用原文件。
 - [Wei Wang](https://wweione.github.io/) 和 [Yibo Zhao](https://zhaoyboo.github.io/) 的照片分别取自 [Wei 的主页头像](https://wweione.github.io/images/profile.jpg)和 [Yibo 的主页头像](https://zhaoyboo.github.io/images/profile.jpg)，图片保存在仓库的 `assets/img/team/` 目录中。
 
+- D 首页的两条 LinkedIn 帖子沿用原站 News 页已有的官方嵌入，分别是博士后招聘与 DMI 介绍。帖子在 LinkedIn 上更新，选登列表本身没有开启定时同步。
+
 ## 外部素材与新绘图形
 
 - C、D 使用 Blacktupelo 拍摄的 [Iribe Center 校园照片](https://commons.wikimedia.org/wiki/File:Iribe_Center_UMD_College_Park_MD.jpg)，采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可。页面和截图中的彩色裁切版本沿用相同许可。
