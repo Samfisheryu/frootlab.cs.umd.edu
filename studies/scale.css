@@ -1,0 +1,10 @@
+:root { --study-width: min(84%, 1340px); }
+@media(min-width:741px) {
+  :root { font-size: 94%; }
+}
+@media(max-width:1050px) {
+  :root { --study-width: 89%; }
+}
+@media(max-width:740px) {
+  :root { --study-width: 91%; }
+}

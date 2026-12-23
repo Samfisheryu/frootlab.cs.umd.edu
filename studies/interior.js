@@ -52,14 +52,15 @@
     github.className = 'github';
     header.append(github);
 
-    const diagram = document.querySelector('#research-index');
-    if (diagram) {
+    const index = document.querySelector('#research-index');
+    if (index) {
       document.title = 'Research | FROOT Lab';
       const heading = document.querySelector('main h1');
       heading.textContent = 'Research';
-      heading.after(diagram.content.cloneNode(true));
+      heading.after(index.content.cloneNode(true));
+      document.querySelector('#research').textContent = 'Funded projects';
       const script = document.createElement('script');
-      script.src = 'studies/network.js';
+      script.src = 'studies/research.js';
       document.head.append(script);
     }
   }

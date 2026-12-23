@@ -80,21 +80,29 @@
   </div>
 </header>
 
-<!-- Only the hybrid study inserts this paper index into the research page. -->
 <template id="research-index">
-  <figure class="research-map">
-    <figcaption>Explore publications by topic</figcaption>
-    <svg viewBox="0 0 1110 380" aria-hidden="true" preserveAspectRatio="none">
-      <g id="lanes"></g>
-    </svg>
-    <nav class="topics" aria-label="Publications by research topic">
-      <a href="publications.html?cat=network-telemetry" style="--ink:#17609a">Network telemetry</a>
-      <a href="publications.html?cat=programmable-networks" style="--ink:#21776f">Programmable networks</a>
-      <a href="publications.html?cat=systems-for-ai" style="--ink:#b13320">Systems for AI</a>
-      <a href="publications.html?cat=ai-for-operations" style="--ink:#8a5400">AI for operations</a>
-      <a href="publications.html?cat=security-privacy" style="--ink:#65549e">Security &amp; privacy</a>
-    </nav>
-  </figure>
+  <section class="research-index" aria-label="Papers by research area">
+    <div>
+      <h2>Research areas</h2>
+      <div class="area-list">
+        <button type="button" value="networks" data-cats="network-telemetry programmable-networks">Networks and measurement</button>
+        <button type="button" value="systems" data-cats="systems-for-ai">Systems for AI</button>
+        <button type="button" value="security" data-cats="security-privacy">Security and privacy</button>
+        <button type="button" value="operations" data-cats="ai-for-operations">AI for cloud operations</button>
+      </div>
+    </div>
+    <div>
+      <h2>Recent papers</h2>
+      <div id="paper-index" aria-live="polite"></div>
+      <nav class="archive-links" aria-label="Browse all papers by topic">
+        <a href="publications.html?cat=network-telemetry">Network telemetry</a>
+        <a href="publications.html?cat=programmable-networks">Programmable networks</a>
+        <a href="publications.html?cat=systems-for-ai">Systems for AI</a>
+        <a href="publications.html?cat=security-privacy">Security and privacy</a>
+        <a href="publications.html?cat=ai-for-operations">AI for operations</a>
+      </nav>
+    </div>
+  </section>
 </template>
 <main class="section" id="main">
   <div class="wrap">
