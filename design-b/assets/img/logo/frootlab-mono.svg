@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 378 159" width="378" height="159" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">FROOT Lab</title>
+  <desc id="desc">Single-ink version of the FROOT Lab lockup. The Calvert rule alternates solid and outlined segments instead of two tones, so the pattern survives in one colour.</desc>
+  <text x="44" y="91" textLength="240" lengthAdjust="spacing" font-family="'IBM Plex Sans', Inter, Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="48" font-weight="500" fill="#0F172A">FROOT Lab</text>
+  <rect x="44.5" y="107.5" width="39" height="7" fill="none" stroke="#0F172A" stroke-width="1"/>
+  <rect x="84" y="107" width="40" height="8" fill="#0F172A"/>
+  <rect x="124.5" y="107.5" width="39" height="7" fill="none" stroke="#0F172A" stroke-width="1"/>
+  <rect x="164" y="107" width="40" height="8" fill="#0F172A"/>
+  <rect x="204.5" y="107.5" width="39" height="7" fill="none" stroke="#0F172A" stroke-width="1"/>
+  <rect x="244" y="107" width="40" height="8" fill="#0F172A"/>
+  <circle cx="311.0" cy="118.0" r="7.5" fill="#0F172A"/><circle cx="325.0" cy="118.0" r="7.5" fill="#0F172A"/><circle cx="318.0" cy="106.0" r="7.5" fill="#0F172A"/><path d="M318.0 98.0 C322.0 90.0 330.0 90.0 330.0 90.0 C330.0 97.0 323.0 100.0 318.0 98.0 Z" fill="#0F172A"/>
+</svg>
