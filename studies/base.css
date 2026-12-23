@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("../assets/fonts/dm-sans.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, figure, dl, dd, ul { margin: 0; }
+body { font-family: "DM Sans", Arial, sans-serif; font-optical-sizing: none; }
+a { color: inherit; text-decoration-thickness: .055em; text-underline-offset: .16em; }
+nav a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+img, svg { display: block; max-width: 100%; }
+ul { list-style: none; padding: 0; }
+p { text-wrap: pretty; }
+html { scroll-padding-top: 1.6rem; }
+.skip:not(:focus) { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+.skip:focus { position: fixed; left: 1rem; top: 1rem; padding: .6rem; background: white; color: black; z-index: 5; }

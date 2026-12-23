@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>FROOT Lab — Systems and networking at Maryland</title>
+  <link rel="icon" href="../assets/img/logo/frootlab-mark.svg">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="network.css">
+  <script src="network.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to research</a>
+  <header>
+    <h1>
+      <svg viewBox="0 0 52 38" width="48" height="36" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <path d="M0 3C26 3 26 35 52 35M0 11C26 11 26 27 52 27M0 19H52M0 27C26 27 26 11 52 11M0 35C26 35 26 3 52 3"/>
+      </svg>
+      FROOT Lab
+    </h1>
+    <nav aria-label="Lab">
+      <a href="../projects.html">Projects</a>
+      <a href="../publications.html">Papers</a>
+      <a href="../team.html">People</a>
+      <a href="../news.html">News</a>
+      <a href="#join">Join us</a>
+    </nav>
+  </header>
+  <main>
+    <div class="statement">
+      <p>We build networks and systems that keep AI infrastructure running.</p>
+      <a href="https://www.cs.umd.edu/">Computer Science at <br>University of Maryland</a>
+    </div>
+    <figure id="demo">
+      <svg viewBox="0 0 1440 380" role="img" aria-labelledby="drawing" preserveAspectRatio="none">
+        <title id="drawing">A conceptual diagram of parallel data paths between two groups of computers</title>
+        <g id="lanes"></g>
+      </svg>
+      <figcaption>
+        <div><strong>R2CC</strong> <a href="../publications.html#r2cc">NSDI ’27</a></div>
+        <p>What happens when a link fails mid-training?<br><span role="status">This sketch shows traffic flowing over parallel links.</span></p>
+        <button id="break" hidden>Break a link</button>
+      </figcaption>
+    </figure>
+    <section id="work">
+      <h2>Research</h2>
+      <div>
+        <article>
+          <h3><a href="../projects.html#r2cc">Distributed training</a></h3>
+          <p>R2CC keeps GPUs communicating through network failures.</p>
+          <a href="https://github.com/r2cc-project/R-2CCL">R-2CCL on GitHub</a>
+        </article>
+        <article>
+          <h3><a href="https://projectdmx.github.io/">Model inspection</a></h3>
+          <p>DMXLab lets researchers inspect and control deep learning models during inference.</p>
+          <a href="https://projectdmx.github.io/">DMXLab</a>
+        </article>
+        <article>
+          <h3><a href="../projects.html#froot">Network telemetry</a></h3>
+          <p>FROOT measures traffic across devices to catch changes as they happen.</p>
+          <a href="../publications.html?cat=network-telemetry">Telemetry papers</a>
+        </article>
+      </div>
+    </section>
+    <section>
+      <h2>Lab news</h2>
+      <div>
+        <article><h3><a href="../news.html#nsf-pcl">NSF funds our research on AI for autonomous biomanufacturing</a></h3><time datetime="2026-07">July 2026</time></article>
+        <article><h3><a href="../news.html#career">Alan Liu receives the NSF CAREER Award</a></h3><time datetime="2026-05">May 2026</time></article>
+      </div>
+    </section>
+    <section id="join">
+      <h2>Join us</h2>
+      <div>
+        <p><a href="https://zaoxing.github.io/">Prof. Alan Zaoxing Liu</a> leads FROOT Lab at Maryland. We welcome inquiries from prospective PhD students and interns.</p>
+        <p><a href="../assets/files/UMD-PhD-Recruit.pdf">PhD recruitment brief</a> &nbsp; <a href="../index.html#join">How to apply</a></p>
+      </div>
+    </section>
+  </main>
+  <footer><a href="https://github.com/Froot-NetSys">GitHub</a><a href="https://www.cs.umd.edu/">UMD Computer Science</a></footer>
+</body>
+</html>
