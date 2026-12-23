@@ -14,8 +14,17 @@ function changeView() {
     else link.removeAttribute('aria-current');
   });
   if (valid) {
-    openLink.href = pages[key];
-    preview.src = pages[key];
+    let next = pages[key];
+    const current = preview.contentDocument?.URL;
+    if (current && ['network','campus'].includes(key)) {
+      const url = new URL(current);
+      if (url.origin === location.origin && url.searchParams.has('study')) {
+        url.searchParams.set('study', key);
+        next = url.href;
+      }
+    }
+    openLink.href = next;
+    preview.src = next;
   } else {
     preview.removeAttribute('src');
   }
@@ -40,11 +49,17 @@ changeView();
 
 // External publications and project sites may disallow embedded browsing.
 preview.addEventListener('load', () => {
-  if (!preview.contentDocument) return;
+  if (!preview.contentDocument || preview.contentDocument.URL === 'about:blank') return;
+  openLink.href = preview.contentDocument.URL;
   for (const link of preview.contentDocument.links) {
     if (link.protocol === 'https:' && link.origin !== location.origin) {
       link.target = '_blank';
       link.rel = 'noopener';
     }
   }
+});
+
+// A filter can update the child URL without loading another document.
+openLink.addEventListener('click', () => {
+  if (preview.contentDocument) openLink.href = preview.contentDocument.URL;
 });

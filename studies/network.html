@@ -14,67 +14,71 @@
   <a class="skip" href="#work">Skip to research</a>
   <header>
     <h1>
-      <svg viewBox="0 0 52 38" width="48" height="36" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-        <path d="M0 3C26 3 26 35 52 35M0 11C26 11 26 27 52 27M0 19H52M0 27C26 27 26 11 52 11M0 35C26 35 26 3 52 3"/>
-      </svg>
+      <svg viewBox="0 0 52 38" width="48" height="36" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><use href="media/marks.svg#network"/></svg>
       FROOT Lab
     </h1>
     <nav aria-label="Lab">
-      <a href="../projects.html">Projects</a>
-      <a href="../publications.html">Papers</a>
-      <a href="../team.html">People</a>
-      <a href="../news.html">News</a>
+      <a href="../projects.html?study=network">Projects</a>
+      <a href="../publications.html?study=network">Papers</a>
+      <a href="../team.html?study=network">People</a>
+      <a href="../news.html?study=network">News</a>
       <a href="#join">Join us</a>
     </nav>
   </header>
   <main>
     <div class="statement">
-      <p>We build networks and systems that keep AI infrastructure running.</p>
-      <a href="https://www.cs.umd.edu/">Computer Science at <br>University of Maryland</a>
+      <p>We study the networks and systems behind cloud computing and AI.</p>
+      <a href="https://www.cs.umd.edu/">University of Maryland<br>Department of Computer Science</a>
     </div>
-    <figure id="demo">
-      <svg viewBox="0 0 1440 380" role="img" aria-labelledby="drawing" preserveAspectRatio="none">
-        <title id="drawing">A conceptual diagram of parallel data paths between two groups of computers</title>
+    <figure>
+      <svg viewBox="0 0 1440 380" aria-hidden="true" preserveAspectRatio="none">
         <g id="lanes"></g>
       </svg>
       <figcaption>
-        <div><strong>R2CC</strong> <a href="../publications.html#r2cc">NSDI ’27</a></div>
-        <p>What happens when a link fails mid-training?<br><span role="status">This sketch shows traffic flowing over parallel links.</span></p>
-        <button id="break" hidden>Break a link</button>
+        <span>Browse papers by topic</span>
+        <nav class="topics" aria-label="Research topics">
+          <a href="../publications.html?study=network&amp;cat=network-telemetry" style="--ink:#7fbeff">Network telemetry</a>
+          <a href="../publications.html?study=network&amp;cat=programmable-networks" style="--ink:#638bff">Programmable networks</a>
+          <a href="../publications.html?study=network&amp;cat=systems-for-ai" style="--ink:#ffa879">Systems for AI</a>
+          <a href="../publications.html?study=network&amp;cat=ai-for-operations" style="--ink:#52d8e4">AI for operations</a>
+          <a href="../publications.html?study=network&amp;cat=security-privacy" style="--ink:#c4b5ff">Security &amp; privacy</a>
+        </nav>
       </figcaption>
     </figure>
     <section id="work">
-      <h2>Research</h2>
+      <h2>Our research</h2>
       <div>
         <article>
-          <h3><a href="../projects.html#r2cc">Distributed training</a></h3>
-          <p>R2CC keeps GPUs communicating through network failures.</p>
-          <a href="https://github.com/r2cc-project/R-2CCL">R-2CCL on GitHub</a>
+          <h3>How do we measure traffic across a changing network?</h3>
+          <p>We combine measurements from switches and servers to help operators spot changes as they happen.</p>
+          <a href="../projects.html?study=network#froot">FROOT</a>
         </article>
         <article>
-          <h3><a href="https://projectdmx.github.io/">Model inspection</a></h3>
-          <p>DMXLab lets researchers inspect and control deep learning models during inference.</p>
+          <h3>What happens inside a model during inference?</h3>
+          <p>We build tools to inspect how deep learning models produce their outputs and to debug unexpected behavior.</p>
           <a href="https://projectdmx.github.io/">DMXLab</a>
         </article>
         <article>
-          <h3><a href="../projects.html#froot">Network telemetry</a></h3>
-          <p>FROOT measures traffic across devices to catch changes as they happen.</p>
-          <a href="../publications.html?cat=network-telemetry">Telemetry papers</a>
+          <h3>Can a cloud service prove its results are correct?</h3>
+          <p>We study how to verify the results of a computation while keeping the underlying data private.</p>
+          <a href="../publications.html?study=network#zk-analytics">zk-Analytics</a>
         </article>
+        <a class="archive" href="../projects.html?study=network">All projects and research areas</a>
       </div>
     </section>
     <section>
       <h2>Lab news</h2>
       <div>
-        <article><h3><a href="../news.html#nsf-pcl">NSF funds our research on AI for autonomous biomanufacturing</a></h3><time datetime="2026-07">July 2026</time></article>
-        <article><h3><a href="../news.html#career">Alan Liu receives the NSF CAREER Award</a></h3><time datetime="2026-05">May 2026</time></article>
+        <article><h3><a href="../news.html?study=network#nsf-pcl">NSF funds our research on AI for autonomous biomanufacturing</a></h3><time datetime="2026-07">July 2026</time></article>
+        <article><h3><a href="../publications.html?study=network#r2cc">R2CC accepted to NSDI ’27</a></h3><time datetime="2026-07">July 2026</time></article>
+        <article><h3><a href="../news.html?study=network#career">Alan Liu receives the NSF CAREER Award</a></h3><time datetime="2026-05">May 2026</time></article>
       </div>
     </section>
     <section id="join">
       <h2>Join us</h2>
       <div>
         <p><a href="https://zaoxing.github.io/">Prof. Alan Zaoxing Liu</a> leads FROOT Lab at Maryland. We welcome inquiries from prospective PhD students and interns.</p>
-        <p><a href="../assets/files/UMD-PhD-Recruit.pdf">PhD recruitment brief</a> &nbsp; <a href="../index.html#join">How to apply</a></p>
+        <p><a href="../assets/files/UMD-PhD-Recruit.pdf">PhD recruitment brief</a> &nbsp; <a href="https://docs.google.com/forms/d/e/1FAIpQLSe5gPfwPG82GaYa3pOHnHAAjatavdDkvLAQxPf22k6zKhtgsA/viewform">Interest form</a></p>
       </div>
     </section>
   </main>
