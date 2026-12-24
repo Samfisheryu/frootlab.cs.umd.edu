@@ -24,7 +24,7 @@
   const news = ['news.html', 'News'];
   if (study === 'campus') items.push(news);
   else items.unshift(news);
-  items.push([home + '#join', 'Join us']);
+  items.push([hybrid ? 'join.html?study=hybrid' : home + '#join', 'Join us']);
   for (const [path, label] of items) {
     const link = document.createElement('a');
     link.href = path;
@@ -52,6 +52,7 @@
     school.href = 'https://www.cs.umd.edu/';
     school.className = 'school';
     school.innerHTML = 'Department of Computer Science<br>University of Maryland';
+    if (hybrid) school.prepend('@\u00a0');
     header.append(school);
   }
   header.append(nav);
@@ -64,6 +65,26 @@
 
     for (const title of document.querySelectorAll('.page-content h2')) {
       title.textContent = title.textContent.replace('Froots', 'Students');
+    }
+
+    const directory = document.querySelector('#post-directory');
+    if (directory) {
+      const panel = directory.content.querySelector('aside');
+      const grid = document.querySelector('.linkedin-grid');
+      grid.previousElementSibling.remove();
+      grid.previousElementSibling.remove();
+      grid.setAttribute('aria-label', 'LinkedIn posts');
+      grid.setAttribute('role', 'group');
+      grid.tabIndex = 0;
+      grid.dataset.feed = 'studies/linkedin.json';
+      panel.append(grid);
+      document.querySelector('.section-intro').replaceWith(panel);
+      const css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = 'studies/linkedin.css';
+      const script = document.createElement('script');
+      script.src = 'studies/linkedin.js';
+      document.head.append(css, script);
     }
 
     const index = document.querySelector('#research-index');

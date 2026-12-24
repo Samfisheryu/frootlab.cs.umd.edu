@@ -9,7 +9,7 @@
 | A 学刊 | 项目和论文资料 | 研究问题、导读与分组 |
 | B 网络 | 论文分类、项目与负责人信息 | 首页介绍、研究短文与招募引导 |
 | C 校园 | 项目资料、成员和新闻信息 | 首页介绍、四组研究方向的归纳与摘要、招募引导 |
-| D 研究目录 | [原首页](https://github.com/Froot-NetSys/frootlab.cs.umd.edu/blob/85f8950edf17bdee1b74acc817eff33b5e95a758/index.html)的实验室介绍、招募段落和三条新闻标题 | 四个方向及摘要沿用 C 版的改写，另有负责人引导语、导航和链接文字。调整了两条同月新闻的顺序及标点 |
+| D 研究目录 | 实验室介绍、原招聘资料和 [Alan 的主页](https://zaoxing.github.io/)所列动态 | 四个方向及摘要沿用 C 版的改写。Join us 按申请类型整理，原招聘简章标注为存档。 |
 
 **原站与 D** 使用同一句话。
 
@@ -21,14 +21,14 @@
 
 ## 内页和研究图
 
-- [论文库](../assets/data/publications.bib)沿用原仓库的 52 条记录，包括题目、作者、会议、年份与分类。论文缩略图也来自原仓库。
+- [论文库](../assets/data/publications.bib)保留原仓库的 52 篇，根据 [Alan 的论文表](https://zaoxing.github.io/publications/)补入 OptCC。共 53 篇。[总览图来源](../assets/img/publications/README.md)记录了三处更新。
 - [项目页](../projects.html)保留了[原站](https://github.com/Froot-NetSys/frootlab.cs.umd.edu/blob/85f8950edf17bdee1b74acc817eff33b5e95a758/projects.html)六个研究方向的长文，以及 R2CC 和 Faultline 的项目介绍。DMXLab 与 ProjectASAP 的短介绍经过压缩改写，B、C、D 共用这两段。
 - B 首页的[网络图](network.js)由 Codex 用 SVG 绘制。五条路径链接到论文库中的五个分类。一篇论文可属于多个分类。曲线、颜色、宽度和位置仅用于视觉区分，无流量、篇数或排名含义。
-- D 研究页按首页的四个方向展示近期论文。每个方向按论文库的第一分类选取最近三篇，同年沿用原顺序。“Networks and measurement”合并 Network Telemetry 和 Programmable Networks。进入完整分类时会包含使用该分类作为次要标签的论文。
+- D 研究页默认展示 Alan 署名末位或倒数第二位的最新四篇论文。选择方向后，按第一分类展示符合署名条件的最新三篇。同年按论文库顺序排列。完整论文页保留所有署名位置和分类。
 - [团队](../team.html)和[新闻](../news.html)的人员信息及新闻事件来自原仓库，页面重新编排。招募 PDF 和大部分成员照片沿用原文件。
 - [Wei Wang](https://wweione.github.io/) 和 [Yibo Zhao](https://zhaoyboo.github.io/) 的照片分别取自 [Wei 的主页头像](https://wweione.github.io/images/profile.jpg)和 [Yibo 的主页头像](https://zhaoyboo.github.io/images/profile.jpg)，图片保存在仓库的 `assets/img/team/` 目录中。
 
-- D 首页的两条 LinkedIn 帖子沿用原站 News 页已有的官方嵌入，分别是博士后招聘与 DMI 介绍。帖子在 LinkedIn 上更新，选登列表本身没有开启定时同步。
+- D 首页和 News 的两条 LinkedIn 帖子沿用原站 News 页已有的官方嵌入，分别是博士后招聘与 DMI 介绍。帖子在 LinkedIn 上更新，选登列表本身没有开启定时同步。
 
 ## 外部素材与新绘图形
 

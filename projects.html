@@ -83,7 +83,10 @@
 <template id="research-index">
   <section class="research-index" aria-label="Papers by research area">
     <div>
-      <h2>Research areas</h2>
+      <div class="index-heading">
+        <h2>Research areas</h2>
+        <button class="reset-areas" type="button" hidden>All areas</button>
+      </div>
       <div class="area-list">
         <button type="button" value="networks" data-cats="network-telemetry programmable-networks">
           <img src="assets/img/research/networks.svg" width="112" height="72" alt="">
@@ -104,9 +107,12 @@
       </div>
     </div>
     <div>
-      <h2>Recent papers</h2>
+      <div class="index-heading">
+        <h2>Recent papers</h2>
+        <a href="publications.html">All publications</a>
+      </div>
       <div id="paper-index" aria-live="polite"></div>
-      <nav class="archive-links" aria-label="Browse all papers by topic">
+      <nav hidden class="archive-links" aria-label="Browse all papers by topic">
         <a href="publications.html?cat=network-telemetry">Network telemetry</a>
         <a href="publications.html?cat=programmable-networks">Programmable networks</a>
         <a href="publications.html?cat=systems-for-ai">Systems for AI</a>

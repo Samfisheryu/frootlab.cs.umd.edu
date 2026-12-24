@@ -80,6 +80,20 @@
   </div>
 </header>
 
+<template id="post-directory">
+    <aside class="linkedin" id="linkedin" aria-label="Selected posts from Prof. Liu">
+      <div class="post-directory">
+        <h2>From LinkedIn</h2>
+        <a class="profile-link" href="https://www.linkedin.com/in/zaoxing/recent-activity/all/">Prof. Liu’s posts</a>
+        <div class="post-list"></div>
+        <div class="post-controls" hidden>
+          <button type="button" aria-label="Previous post">←</button>
+          <span aria-live="polite" aria-atomic="true"></span>
+          <button type="button" aria-label="Next post">→</button>
+        </div>
+      </div>
+    </aside>
+</template>
 <main class="section" id="main">
   <div class="wrap">
     <h1 class="section-title">News</h1>
@@ -88,6 +102,7 @@
     <div class="content-shell page-content">
       <h2>2026</h2>
       <ul class="pub-list news-list" role="list">
+        <li id="optcc-news"><span class="news-date">December 2026</span> <span class="news-text"><a href="publications.html#optcc">OptCC</a> to appear in ICLR ’27. Congratulations to Peiqing and the team!</span></li>
         <li id="nsf-pcl"><span class="news-date">July 2026</span> <span class="news-text">Excited to receive an <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2607564" target="_blank" rel="noopener">NSF PCL award</a> to work on AI acceleration for <a href="https://today.umd.edu/nsf-awards-umd-17-3m-to-establish-autonomous-biomanufacturing-lab" target="_blank" rel="noopener">autonomous biomanufacturing</a>! Thanks, NSF!</span></li>
         <li><span class="news-date">July 2026</span> <span class="news-text"><a href="publications.html#r2cc">R2CC</a> to appear in NSDI '27. Congrats to the team!</span></li>
         <li id="career"><span class="news-date">May 2026</span> <span class="news-text">Honored to receive the <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2544434" target="_blank" rel="noopener">NSF CAREER Award</a>! Thanks, NSF!</span></li>
@@ -169,11 +184,11 @@
       sync automatically -- add new posts here by hand as they're published.
     -->
     <div class="linkedin-grid">
-      <div class="linkedin-slot">
+      <div class="linkedin-slot" data-title="Postdoctoral positions at UMD">
         <iframe loading="lazy" src="https://www.linkedin.com/embed/feed/update/urn:li:share:7498150496646352896"
                 height="578" width="504" frameborder="0" allowfullscreen title="LinkedIn post: the lab is recruiting postdoctoral researchers"></iframe>
       </div>
-      <div class="linkedin-slot">
+      <div class="linkedin-slot" data-title="Introducing Deep Model Inspection">
         <iframe loading="lazy" src="https://www.linkedin.com/embed/feed/update/urn:li:share:7496234053923233792?collapsed=1"
                 height="490" width="504" frameborder="0" allowfullscreen title="LinkedIn post: introducing DMI, Deep Model Inspection"></iframe>
       </div>

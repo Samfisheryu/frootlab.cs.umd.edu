@@ -88,20 +88,9 @@ footer p { margin-top: .6rem; }
 
 .hybrid h1 a, .hybrid h1 a:hover { text-decoration: none; color: inherit; }
 .hybrid .intro p { text-wrap: balance; }
-.hybrid #join p { max-width: 62ch; line-height: 1.55; }
-.hybrid #join a { margin-right: 1rem; }
-.linkedin { margin-top: clamp(2rem, 3vw, 3rem); }
-.linkedin-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
-  gap: 1.25rem;
-  margin-top: 1.4rem;
+@media(max-width:930px) {
+  body.hybrid { grid-template-columns: 29% minmax(0,1fr); }
 }
-.linkedin-slot iframe { display: block; width: 100%; max-width: 504px; margin-inline: auto; border: 0; }
-.linkedin-slot { container-type: inline-size; }
-@container (max-width: 420px) {
-  .linkedin-slot iframe[height="578"] { height: 624px; }
-}
-@container (max-width: 340px) {
-  .linkedin-slot iframe[height="578"] { height: 705px; }
+@media(max-width:740px) {
+  .hybrid header p { max-width: none; }
 }
