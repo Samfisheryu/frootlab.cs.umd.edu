@@ -67,6 +67,22 @@
       title.textContent = title.textContent.replace('Froots', 'Students');
     }
 
+    const alumni = document.querySelector('.team-grid.alumni');
+    if (alumni) {
+      const list = document.createElement('ul');
+      list.className = 'people-list';
+      list.setAttribute('role', 'list');
+      for (const card of alumni.children) {
+        const item = document.createElement('li');
+        item.id = card.id;
+        const role = card.querySelector('.role');
+        role.textContent = '(' + role.textContent + ')';
+        item.append(...card.querySelector('h3').childNodes, ' ', role);
+        list.append(item);
+      }
+      alumni.replaceWith(list);
+    }
+
     const directory = document.querySelector('#post-directory');
     if (directory) {
       const panel = directory.content.querySelector('aside');

@@ -82,13 +82,10 @@
 
 <template id="post-directory">
     <aside class="linkedin" id="linkedin" aria-label="Selected posts from Prof. Liu">
-      <div class="post-directory">
-        <h2>From LinkedIn</h2>
-        <a class="profile-link" href="https://www.linkedin.com/in/zaoxing/recent-activity/all/">Prof. Liu’s posts</a>
-        <div class="post-list"></div>
+      <div class="post-heading">
+        <h2><a href="https://www.linkedin.com/in/zaoxing/recent-activity/all/" aria-label="Prof. Liu on LinkedIn">LinkedIn</a></h2>
         <div class="post-controls" hidden>
           <button type="button" aria-label="Previous post">←</button>
-          <span aria-live="polite" aria-atomic="true"></span>
           <button type="button" aria-label="Next post">→</button>
         </div>
       </div>
@@ -184,11 +181,11 @@
       sync automatically -- add new posts here by hand as they're published.
     -->
     <div class="linkedin-grid">
-      <div class="linkedin-slot" data-title="Postdoctoral positions at UMD">
+      <div class="linkedin-slot">
         <iframe loading="lazy" src="https://www.linkedin.com/embed/feed/update/urn:li:share:7498150496646352896"
                 height="578" width="504" frameborder="0" allowfullscreen title="LinkedIn post: the lab is recruiting postdoctoral researchers"></iframe>
       </div>
-      <div class="linkedin-slot" data-title="Introducing Deep Model Inspection">
+      <div class="linkedin-slot">
         <iframe loading="lazy" src="https://www.linkedin.com/embed/feed/update/urn:li:share:7496234053923233792?collapsed=1"
                 height="490" width="504" frameborder="0" allowfullscreen title="LinkedIn post: introducing DMI, Deep Model Inspection"></iframe>
       </div>

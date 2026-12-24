@@ -28,7 +28,7 @@
 - [团队](../team.html)和[新闻](../news.html)的人员信息及新闻事件来自原仓库，页面重新编排。招募 PDF 和大部分成员照片沿用原文件。
 - [Wei Wang](https://wweione.github.io/) 和 [Yibo Zhao](https://zhaoyboo.github.io/) 的照片分别取自 [Wei 的主页头像](https://wweione.github.io/images/profile.jpg)和 [Yibo 的主页头像](https://zhaoyboo.github.io/images/profile.jpg)，图片保存在仓库的 `assets/img/team/` 目录中。
 
-- D 首页和 News 的两条 LinkedIn 帖子沿用原站 News 页已有的官方嵌入，分别是博士后招聘与 DMI 介绍。帖子在 LinkedIn 上更新，选登列表本身没有开启定时同步。
+- D 首页和 News 保留了原站博士后招聘与 DMI 介绍的官方嵌入，另加入 Alan 的 [NSF CAREER](https://www.linkedin.com/posts/zaoxing_thrilled-to-receive-a-national-science-foundation-activity-7466154199525855232-xn_Y) 和 [NAIC 2026](https://www.linkedin.com/posts/zaoxing_sigcomm-networking-ai-activity-7447449029082415104-EYtD) 两条公开帖。帖子在 LinkedIn 上更新，选登列表本身没有开启定时同步。
 
 ## 外部素材与新绘图形
 
