@@ -62,13 +62,37 @@
     github.className = 'github';
     header.append(github);
 
+    for (const title of document.querySelectorAll('.page-content h2')) {
+      title.textContent = title.textContent.replace('Froots', 'Students');
+    }
+
     const index = document.querySelector('#research-index');
     if (index) {
       document.title = 'Research | FROOT Lab';
       const heading = document.querySelector('main h1');
       heading.textContent = 'Research';
       heading.after(index.content.cloneNode(true));
-      document.querySelector('#research').textContent = 'Funded projects';
+      const funded = document.querySelector('#research');
+      funded.textContent = 'Funded projects';
+      funded.nextElementSibling.remove();
+      const openSource = document.querySelector('.section-subtitle--tight');
+      const intro = openSource.nextElementSibling;
+      const headingRow = document.createElement('div');
+      headingRow.className = 'project-heading';
+      const labLink = intro.querySelector('a');
+      labLink.textContent = 'Lab GitHub';
+      openSource.before(headingRow);
+      headingRow.append(openSource, labLink);
+      intro.remove();
+      const marks = { R2CC: 'r2cc', DMXLab: 'dmxlab', ProjectASAP: 'asap', Faultline: 'faultline' };
+      for (const link of document.querySelectorAll('.card h3 a')) {
+        const mark = marks[link.textContent];
+        if (!mark) continue;
+        const image = new Image(42, 42);
+        image.alt = '';
+        image.src = 'assets/img/research/' + mark + '.svg';
+        link.prepend(image);
+      }
       const script = document.createElement('script');
       script.src = 'studies/research.js';
       document.head.append(script);

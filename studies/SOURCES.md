@@ -36,3 +36,4 @@
 - A 使用 [Henriette Vincent 的红醋栗版画](https://commons.wikimedia.org/wiki/File:Vincent_ribes-rubrum-1820.jpg)，属于公有领域。
 - B、D 的[双行标志](../assets/img/logo/froot-lab.png)由实验室提供，网页保留原图，B 的深色背景通过 CSS 显示浅色字。标签页图标取自第一个 o 和上方的红叶。
 - [早期方案中的浆果和网络图形](media/marks.svg)由 Codex 绘制，浆果造型参考原站标志。
+- D 版 Research 页采用 [AsapDB 标志](https://projectasap.github.io/assets/img/brand/asapdb-mark.svg)和 [Faultline 站点图标](https://faultline-project.github.io/website/icon.svg)（收紧 viewBox）。四个方向以及 R2CC、DMXLab 的图示均为本站绘制。
