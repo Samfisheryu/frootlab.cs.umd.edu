@@ -8,3 +8,34 @@
 @media(max-width:740px) {
   :root { --study-width: 91%; }
 }
+
+/* Show the 866 × 626 wordmark within the original 1254px square artwork. */
+.wordmark:has(img) {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 866 / 626;
+}
+.wordmark:has(img) img {
+  display: block;
+  position: absolute;
+  width: calc(100% * 1254 / 866);
+  max-width: none;
+  height: auto;
+  left: calc(-100% * 195 / 866);
+  top: calc(-100% * 329 / 626);
+}
+:is(body.network, [data-study="network"]) .wordmark {
+  width: clamp(5.25rem, 6.5vw, 6.5rem);
+  mix-blend-mode: screen;
+}
+:is(body.network, [data-study="network"]) .wordmark img { filter: contrast(1.04) invert(1) hue-rotate(199deg) saturate(9) brightness(1.16); }
+:is(body.hybrid, [data-study="hybrid"]) .wordmark img { filter: contrast(1.04); }
+:is(body.hybrid, [data-study="hybrid"]) header { background-color: #fcfbf8; }
+:is(body.hybrid, [data-study="hybrid"]) .wordmark {
+  width: min(14vw, 13.5rem);
+  mix-blend-mode: multiply;
+}
+@media (max-width: 740px) {
+  :is(body.hybrid, [data-study="hybrid"]) .wordmark { width: clamp(5.75rem, 26vw, 7rem); }
+}

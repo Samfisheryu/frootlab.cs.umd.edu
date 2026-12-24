@@ -13,7 +13,7 @@ body {
   line-height: 1.35;
 }
 header { position: sticky; top: 3rem; align-self: start; }
-h1 {
+body:not(.hybrid) h1 {
   color: var(--red);
   font-size: min(5.45vw, 5.55rem);
   line-height: .84;
@@ -74,7 +74,7 @@ footer p { margin-top: .6rem; }
 @media(max-width:740px){
   body { display: block; margin-top: 1.25rem; }
   header { position: static; display: grid; grid-template-columns: auto 1fr; margin-bottom: 1.5rem; }
-  h1 { font-size: 2.7rem; }
+  body:not(.hybrid) h1 { font-size: 2.7rem; }
   header p { text-wrap: balance; margin: 0; font-size: .83rem; text-align: right; align-self: end; justify-self: end; }
   header nav { display: flex; justify-content: space-between; grid-column: 1/-1; margin-top: 1.6rem; font-size: clamp(.91rem,4vw,1.12rem); }
   .github { display: none; }

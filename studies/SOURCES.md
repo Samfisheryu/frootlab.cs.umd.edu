@@ -34,4 +34,5 @@
 
 - C、D 使用 Blacktupelo 拍摄的 [Iribe Center 校园照片](https://commons.wikimedia.org/wiki/File:Iribe_Center_UMD_College_Park_MD.jpg)，采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可。页面和截图中的彩色裁切版本沿用相同许可。
 - A 使用 [Henriette Vincent 的红醋栗版画](https://commons.wikimedia.org/wiki/File:Vincent_ribes-rubrum-1820.jpg)，属于公有领域。
-- [字标旁的浆果和网络图形](media/marks.svg)由 Codex 绘制，浆果造型参考原站标志。
+- B、D 的[双行标志](../assets/img/logo/froot-lab.png)由实验室提供，网页保留原图，B 的深色背景通过 CSS 显示浅色字。标签页图标取自第一个 o 和上方的红叶。
+- [早期方案中的浆果和网络图形](media/marks.svg)由 Codex 绘制，浆果造型参考原站标志。

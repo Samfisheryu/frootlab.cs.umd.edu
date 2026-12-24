@@ -37,9 +37,14 @@
   brand.href = home;
   brand.className = 'wordmark';
   brand.setAttribute('aria-label', 'FROOT Lab home');
-  brand.innerHTML = campus
+  brand.innerHTML = study === 'campus'
     ? 'FROOT<br>Lab <svg width="48" viewBox="0 0 48 52" aria-hidden="true"><use href="studies/media/marks.svg#campus"/></svg>'
-    : '<svg width="48" height="36" viewBox="0 0 52 38" aria-hidden="true"><use href="studies/media/marks.svg#network"/></svg> FROOT Lab';
+    : '<img src="assets/img/logo/froot-lab.png" alt="Froot Lab" width="1254" height="1254">';
+  if (study !== 'campus') {
+    document.querySelectorAll('link[rel="icon"][type="image/png"]').forEach(el => el.remove());
+    document.querySelector('link[rel="icon"]').href = 'assets/img/logo/leaf-o.svg';
+    document.querySelector('link[rel="apple-touch-icon"]').href = 'assets/img/logo/froot-lab.png';
+  }
   header.className = 'masthead';
   header.replaceChildren(brand);
   if (campus) {
