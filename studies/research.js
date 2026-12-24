@@ -73,6 +73,6 @@
     showArea(areaFromURL());
   }, { once: true });
   const reader = document.createElement('script');
-  reader.src = 'assets/js/publications.js';
+  reader.src = 'assets/js/publications.js?v=arxiv1';
   document.head.append(reader);
 })();

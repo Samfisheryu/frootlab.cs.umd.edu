@@ -21,7 +21,7 @@
 
 ## 内页和研究图
 
-- [论文库](../assets/data/publications.bib)保留原仓库的 52 篇，根据 [Alan 的论文表](https://zaoxing.github.io/publications/)补入 OptCC。共 53 篇。[总览图来源](../assets/img/publications/README.md)记录了三处更新。
+- [论文库](../assets/data/publications.bib)保留原仓库的 52 篇，根据 [Alan 的论文表](https://zaoxing.github.io/publications/)补入 OptCC。另按 [arXiv 作者列表](https://arxiv.org/search/?query=Liu%2C+Zaoxing&searchtype=author)补入 5 篇 Alan 末位署名的预印本，共 58 篇。[总览图来源](../assets/img/publications/README.md)记录了三处更新。
 - [项目页](../projects.html)保留了[原站](https://github.com/Froot-NetSys/frootlab.cs.umd.edu/blob/85f8950edf17bdee1b74acc817eff33b5e95a758/projects.html)六个研究方向的长文，以及 R2CC 和 Faultline 的项目介绍。DMXLab 与 ProjectASAP 的短介绍经过压缩改写，B、C、D 共用这两段。
 - B 首页的[网络图](network.js)由 Codex 用 SVG 绘制。五条路径链接到论文库中的五个分类。一篇论文可属于多个分类。曲线、颜色、宽度和位置仅用于视觉区分，无流量、篇数或排名含义。
 - D 研究页默认展示 Alan 署名末位或倒数第二位的最新四篇论文。选择方向后，按第一分类展示符合署名条件的最新三篇。同年按论文库顺序排列。完整论文页保留所有署名位置和分类。
