@@ -83,10 +83,11 @@
       alumni.replaceWith(list);
     }
 
-    const directory = document.querySelector('#post-directory');
-    if (directory) {
-      const panel = directory.content.querySelector('aside');
-      const grid = document.querySelector('.linkedin-grid');
+    const grid = document.querySelector('.linkedin-grid');
+    if (grid) {
+      const panel = document.createElement('aside');
+      panel.className = panel.id = 'linkedin';
+      panel.setAttribute('aria-label', 'Selected posts from Prof. Liu');
       grid.previousElementSibling.remove();
       grid.previousElementSibling.remove();
       grid.setAttribute('aria-label', 'LinkedIn posts');
@@ -97,9 +98,9 @@
       document.querySelector('.section-intro').replaceWith(panel);
       const css = document.createElement('link');
       css.rel = 'stylesheet';
-      css.href = 'studies/linkedin.css';
+      css.href = 'studies/linkedin.css?v=posts5';
       const script = document.createElement('script');
-      script.src = 'studies/linkedin.js';
+      script.src = 'studies/linkedin.js?v=posts5';
       document.head.append(css, script);
     }
 
