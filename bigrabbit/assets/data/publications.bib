@@ -1,0 +1,705 @@
+% FROOT Lab publications.
+%
+% This file is the single source for publications.html: the page reads it in
+% the browser (assets/js/publications.js) and renders one entry per record,
+% grouped by year, newest first. Within a year, entries keep the order they
+% have in this file, so put the most important ones first.
+%
+% Standard BibTeX fields used:
+%   title, author (separated by " and "), year, booktitle (for @inproceedings),
+%   journal (for @article), url (arXiv URLs are labeled automatically).
+%   eprint = arXiv ID when a separate proceedings or journal URL is available.
+% Extra fields understood by the renderer:
+%   venue  = short display name for the venue, e.g. {USENIX NSDI}. If absent,
+%            booktitle/journal is shown. Conference venues get a 'YY suffix.
+%   code   = URL shown as "Code".
+%   note   = short status text appended to the venue line, e.g. {To appear}.
+%   award  = shown on its own line in bold, e.g. {Best Paper Award}.
+%   category = research topics, comma-separated, primary first, e.g.
+%            {Network Telemetry, Security \& Privacy}. They become the
+%            Category filter and clickable tags; reuse existing labels exactly
+%            so papers group together.
+%   image  = thumbnail path, e.g. {assets/img/publications/r2cc.jpg}. Without
+%            one, a placeholder showing the venue and year is drawn.
+% The citation key becomes the entry's HTML id, so index.html can link to
+% publications.html#r2cc.
+
+@inproceedings{optcc,
+  title     = {Bandwidth-Optimal AllReduce Under Network Failures},
+  author    = {Peiqing Chen and Jiedong Jiang and Nengneng Yu and Yuefeng Wang and Sixian Xiong and Wei Wang and Zaoxing Liu},
+  booktitle = {International Conference on Learning Representations},
+  venue     = {ICLR},
+  year      = {2027},
+  category  = {Systems for AI},
+  image     = {assets/img/publications/optcc.png},
+  url       = {https://arxiv.org/abs/2606.01680},
+  note      = {OptCC · To appear}
+}
+
+@inproceedings{r2cc,
+  title     = {R2CC: Reliable and Resilient Collective Communication for Distributed Learning},
+  author    = {Wei Wang and Nengneng Yu and Sixian Xiong and Zaoxing Liu},
+  booktitle = {USENIX Symposium on Networked Systems Design and Implementation},
+  venue     = {USENIX NSDI},
+  year      = {2027},
+  category  = {Systems for AI},
+  image     = {assets/img/publications/r2cc.jpg},
+  url       = {https://arxiv.org/pdf/2512.25059},
+  code      = {https://github.com/r2cc-project/R-2CCL},
+  note      = {To appear}
+}
+
+@misc{mint,
+  title     = {MINT: Online Monitoring of Model Internals During Distributed LLM Training},
+  author    = {Sixian Xiong and Nengneng Yu and Yibo Zhao and Wei Wang and Zaoxing Liu},
+  howpublished= {arXiv preprint},
+  year      = {2026},
+  category  = {Systems for AI},
+  image     = {assets/img/publications/mint.jpg},
+  url       = {https://arxiv.org/abs/2612.29748}
+}
+
+@misc{safeserve,
+  title     = {SafeServe: Securing LLM Agents via Introspective Serving},
+  author    = {Yibo Zhao and Yunze Zhao and Nengneng Yu and Sixian Xiong and Zaoxing Liu},
+  howpublished= {arXiv preprint},
+  year      = {2026},
+  category  = {Security \& Privacy, Systems for AI},
+  image     = {assets/img/publications/safeserve.jpg},
+  url       = {https://arxiv.org/abs/2612.25579},
+  code      = {https://github.com/ProjectDMX/SafeServe}
+}
+
+@misc{bigrabbit,
+  title     = {BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching},
+  author    = {Nengneng Yu and Peiqing Chen and Yuchen You and Sixian Xiong and Yibo Zhao and Lin Yang and Zaoxing Liu},
+  howpublished= {arXiv preprint},
+  year      = {2026},
+  category  = {Systems for AI},
+  image     = {assets/img/publications/bigrabbit.jpg},
+  url       = {https://arxiv.org/abs/2612.22935},
+  code      = {https://github.com/ProjectDMX/BigRabbit}
+}
+
+@misc{miso,
+  title     = {Multi-Signal Internal-State Online Quality Monitoring for LLM Serving},
+  author    = {Yibo Zhao and Nengneng Yu and Sixian Xiong and Yunze Zhao and Zaoxing Liu},
+  howpublished= {arXiv preprint},
+  year      = {2026},
+  category  = {Systems for AI, AI for Operations},
+  image     = {assets/img/publications/miso.jpg},
+  url       = {https://arxiv.org/abs/2612.03021}
+}
+
+@misc{dmi-lib,
+  title     = {Enabling Performant and Flexible Model-Internal Observability for LLM Inference},
+  author    = {Nengneng Yu and Sixian Xiong and Yibo Zhao and Wei Wang and Zaoxing Liu},
+  howpublished= {arXiv preprint},
+  year      = {2026},
+  category  = {Systems for AI},
+  image     = {assets/img/publications/dmi-lib.jpg},
+  url       = {https://arxiv.org/abs/2605.11093},
+  code      = {https://github.com/ProjectDMX/DMI}
+}
+
+@misc{grief,
+  title     = {Continuous Discovery of Vulnerabilities in LLM Serving Systems with Fuzzing},
+  author    = {Yunze Zhao and Yibo Zhao and Yuchen Zhang and Zaoxing Liu and Michelle L. Mazurek},
+  howpublished= {arXiv preprint},
+  year      = {2026},
+  category  = {Security \& Privacy, Systems for AI},
+  image     = {assets/img/publications/grief.jpg},
+  url       = {https://arxiv.org/abs/2605.11202}
+}
+
+@inproceedings{zk-analytics,
+  title     = {Zero-Knowledge Cloud Analytics (zk-Analytics)},
+  author    = {Zeying Zhu and Clarence Lam and Alexander Frolov and Ian Miers and Zaoxing Liu},
+  booktitle = {ACM SIGCOMM},
+  venue     = {ACM SIGCOMM},
+  year      = {2026},
+  category  = {Security \& Privacy},
+  image     = {assets/img/publications/zk-analytics.jpg},
+  url       = {https://zaoxing.github.io/papers/2026/SIGCOMM26_zkAnalytics.pdf},
+  code      = {https://github.com/Froot-NetSys/zk-Analytics}
+}
+
+@inproceedings{prvtel,
+  title     = {PrvTel: Lightweight Models for Private and Accurate Telemetry Data Retention},
+  author    = {Yajie Zhou and Fuheng Zhao and Eric Wang and Ayse Coskun and Divyakant Agrawal and Amr El Abbadi and Zaoxing Liu},
+  booktitle = {USENIX Symposium on Networked Systems Design and Implementation},
+  venue     = {USENIX NSDI},
+  year      = {2026},
+  category  = {Network Telemetry, Security \& Privacy, AI for Operations},
+  image     = {assets/img/publications/prvtel.jpg},
+  url       = {https://www.usenix.org/system/files/nsdi26-zhou-yajie.pdf},
+  code      = {https://github.com/Froot-NetSys/PrvTel}
+}
+
+@inproceedings{netarena,
+  title     = {NetArena: Dynamic Benchmarks for AI Agents in Network Automation},
+  author    = {Yajie Zhou and Jiajun Ruan and Eric S. Wang and Sadjad Fouladi and Francis Y. Yan and Kevin Hsieh and Zaoxing Liu},
+  booktitle = {International Conference on Learning Representations},
+  venue     = {ICLR},
+  year      = {2026},
+  category  = {AI for Operations},
+  image     = {assets/img/publications/netarena.jpg},
+  url       = {https://arxiv.org/abs/2506.03231},
+  code      = {https://github.com/Froot-NetSys/NetArena},
+  award     = {\#1 Coding Agent Bench in the Berkeley AgentX AgentBeats Competition}
+}
+
+@inproceedings{tidal,
+  title     = {Tidal: Tackling Concept Drift in Provenance-based Advanced Persistent Threats Detection},
+  author    = {Yajie Zhou and Nengneng Yu and Tuo Zhao and Zaoxing Liu},
+  booktitle = {NINeS},
+  venue     = {NINeS},
+  year      = {2026},
+  category  = {Security \& Privacy, AI for Operations},
+  image     = {assets/img/publications/tidal.jpg},
+  url       = {https://zaoxing.github.io/papers/2026/NINeS26_Tidal.pdf},
+  code      = {https://github.com/Froot-NetSys/TIDAL}
+}
+
+@inproceedings{meshagent,
+  title     = {MeshAgent: Enabling Reliable Network Management with Large Language Models},
+  author    = {Yajie Zhou and Kevin Hsieh and Sathiya Kumaran Mani and Srikanth Kandula and Zaoxing Liu},
+  booktitle = {ACM SIGMETRICS},
+  venue     = {ACM SIGMETRICS},
+  year      = {2026},
+  category  = {AI for Operations},
+  image     = {assets/img/publications/meshagent.jpg},
+  url       = {https://zaoxing.github.io/papers/2026/SIGMETRICS26_MeshAgent.pdf},
+  code      = {https://github.com/Froot-NetSys/MeshAgent}
+}
+
+@inproceedings{disketch,
+  title     = {Spatiotemporal Sketch Disaggregation: Streaming Analytics with Heterogeneous Resources},
+  author    = {Jonatan Langlet and Peiqing Chen and Michael Mitzenmacher and Zaoxing Liu and Ran Ben Basat and Gianni Antichi},
+  booktitle = {IEEE International Conference on Data Engineering},
+  venue     = {IEEE ICDE},
+  year      = {2026},
+  category  = {Approximate Analytics, Network Telemetry},
+  image     = {assets/img/publications/disketch.jpg},
+  url       = {https://zaoxing.github.io/papers/2026/ICDE26_DiSketch.pdf}
+}
+
+@article{gastric-multiomics,
+  title     = {A 15-Layer Multi-Omics Analysis of Gastric Cancer Ecotypes Provides Therapeutic Insights},
+  author    = {CPTAC Team and Nengneng Yu and Zaoxing Liu},
+  journal   = {Cell Reports Medicine},
+  year      = {2026},
+  category  = {Scientific Computing},
+  image     = {assets/img/publications/gastric-multiomics.jpg},
+  url       = {https://pubmed.ncbi.nlm.nih.gov/42013851/},
+  note      = {AI techniques for multi-omics data analysis}
+}
+
+@inproceedings{verifiable-telemetry,
+  title     = {Towards Verifiable Network Telemetry without Special Purpose Hardware},
+  author    = {Jaechan An and Zeying Zhu and Ian Miers and Zaoxing Liu},
+  booktitle = {ACM Workshop on Hot Topics in Networks},
+  venue     = {ACM HotNets},
+  year      = {2025},
+  category  = {Network Telemetry, Security \& Privacy},
+  image     = {assets/img/publications/verifiable-telemetry.jpg}
+}
+
+@inproceedings{promsketch,
+  title     = {Approximation-First Timeseries Monitoring Query At Scale (PromSketch)},
+  author    = {Zeying Zhu and Jonathan Chamberlain and Kenny Wu and David Starobinski and Zaoxing Liu},
+  booktitle = {International Conference on Very Large Data Bases},
+  venue     = {VLDB},
+  year      = {2025},
+  category  = {Approximate Analytics},
+  image     = {assets/img/publications/promsketch.jpg},
+  archivePrefix = {arXiv},
+  eprint    = {2505.10560},
+  url       = {https://zaoxing.github.io/papers/2025/VLDB25_PromSketch.pdf},
+  code      = {https://github.com/Froot-NetSys/PromSketch-Standalone}
+}
+
+@inproceedings{octocache,
+  title     = {OctoCache: Caching Voxels for Accelerating 3D Occupancy Mapping in Autonomous Systems},
+  author    = {Peiqing Chen and Minghao Li and Zishen Wan and Yu-Shun Hsiao and Minlan Yu and Vijay Janapa Reddi and Zaoxing Liu},
+  booktitle = {ACM International Conference on Architectural Support for Programming Languages and Operating Systems},
+  venue     = {ACM ASPLOS},
+  year      = {2025},
+  category  = {Systems for AI},
+  image     = {assets/img/publications/octocache.jpg},
+  url       = {https://zaoxing.github.io/papers/2025/ASPLOS25_OctoCache.pdf}
+}
+
+@inproceedings{rtc-compliance,
+  title     = {Protocol Compliance in Popular RTC Applications},
+  author    = {Peiqing Chen* and Peng Qiu* and Anonymous and Zaoxing Liu},
+  booktitle = {ACM Internet Measurement Conference},
+  venue     = {ACM IMC},
+  year      = {2025},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/rtc-compliance.jpg},
+  url       = {https://zaoxing.github.io/papers/2025/IMC25_RTC.pdf},
+  code      = {https://github.com/Froot-NetSys/RTC_relay_infrastructure_measurement}
+}
+
+@inproceedings{k8s-edos,
+  title     = {Exploiting Kubernetes Autoscaling for Economic Denial of Sustainability},
+  author    = {Jonathan Chamberlain and Jilin Zheng and Zeying Zhu and Zaoxing Liu and David Starobinski},
+  booktitle = {ACM SIGMETRICS},
+  venue     = {ACM SIGMETRICS},
+  year      = {2025},
+  category  = {Security \& Privacy},
+  image     = {assets/img/publications/k8s-edos.jpg},
+  url       = {https://zaoxing.github.io/papers/2025/SIGMETRICS25_EDoS.pdf}
+}
+
+@article{telemetry-survey,
+  title     = {Compact Data Structures for Network Telemetry},
+  author    = {Shir Landau Feibish and Zaoxing Liu and Jennifer Rexford},
+  journal   = {ACM Computing Surveys},
+  year      = {2025},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/telemetry-survey.jpg},
+  archivePrefix = {arXiv},
+  eprint    = {2311.02636},
+  url       = {https://zaoxing.github.io/papers/2025/Telemetry_Survey_CSUR.pdf}
+}
+
+@inproceedings{octosketch,
+  title     = {OctoSketch: Enabling Real-Time, Continuous Network Monitoring over Multiple Cores},
+  author    = {Yinda Zhang and Peiqing Chen and Zaoxing Liu},
+  booktitle = {USENIX Symposium on Networked Systems Design and Implementation},
+  venue     = {USENIX NSDI},
+  year      = {2024},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/octosketch.jpg},
+  url       = {https://zaoxing.github.io/papers/2024/NSDI24_OctoSketch.pdf},
+  code      = {https://github.com/Froot-NetSys/OctoSketch}
+}
+
+@inproceedings{netmigrate,
+  title     = {In-Memory Key-Value Store Live Migration with NetMigrate},
+  author    = {Zeying Zhu and Yibo Zhao and Zaoxing Liu},
+  booktitle = {USENIX Conference on File and Storage Technologies},
+  venue     = {USENIX FAST},
+  year      = {2024},
+  category  = {Programmable Networks},
+  image     = {assets/img/publications/netmigrate.jpg},
+  url       = {https://zaoxing.github.io/papers/2024/FAST24_NetMigrate.pdf},
+  code      = {https://github.com/Froot-NetSys/NetMigrate}
+}
+
+@inproceedings{sketchplan,
+  title     = {Raising the Level of Abstraction for Sketch-Based Network Telemetry with SketchPlan},
+  author    = {Milind Srivastava and Shao-Tse Hung and Hun Namkung and Kate Lin and Zaoxing Liu and Vyas Sekar},
+  booktitle = {ACM Internet Measurement Conference},
+  venue     = {ACM IMC},
+  year      = {2024},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/sketchplan.jpg},
+  url       = {https://zaoxing.github.io/papers/2024/IMC24_SketchPlan.pdf}
+}
+
+@inproceedings{trustsketch,
+  title     = {TrustSketch: Trustworthy Sketch-based Telemetry on Cloud Hosts},
+  author    = {Zhuo Cheng and Maria Apostolaki and Zaoxing Liu and Vyas Sekar},
+  booktitle = {Network and Distributed System Security Symposium},
+  venue     = {NDSS Symposium},
+  year      = {2024},
+  category  = {Network Telemetry, Security \& Privacy},
+  image     = {assets/img/publications/trustsketch.jpg},
+  url       = {https://zaoxing.github.io/papers/2024/NDSS24_TrustSketch.pdf}
+}
+
+@inproceedings{gear,
+  title     = {GEAR: An Efficient KV Cache Compression Recipe for Near-Lossless Generative Inference of LLM},
+  author    = {Hao Kang and Qingru Zhang and Souvik Kundu and Geonhwa Jeong and Zaoxing Liu and Tushar Krishna and Tuo Zhao},
+  booktitle = {NeurIPS ENLSP Workshop},
+  venue     = {NeurIPS ENLSP Workshop},
+  year      = {2024},
+  category  = {Systems for AI},
+  image     = {assets/img/publications/gear.jpg},
+  url       = {https://arxiv.org/abs/2403.05527},
+  award     = {Best Paper Candidate}
+}
+
+@article{optical-ddos,
+  title     = {Analyzing the Benefits of Optical Topology Programming for Mitigating Link-Flood DDoS Attacks},
+  author    = {Matthew Nance-Hall and Zaoxing Liu and Vyas Sekar and Ramakrishnan Durairajan},
+  journal   = {IEEE Transactions on Dependable and Secure Computing},
+  year      = {2024},
+  category  = {Security \& Privacy, Programmable Networks},
+  image     = {assets/img/publications/optical-ddos.jpg},
+  url       = {https://zaoxing.github.io/papers/2024/TDSC24_Optical.pdf}
+}
+
+@inproceedings{astraea,
+  title     = {Unleashing Performance Insights with Online Probabilistic Tracing},
+  author    = {Mert Toslali and Syed Qasim and Srinivasan Parthasarathy and Fabio Oliveira and Hai Huang and Gianluca Stringhini and Zaoxing Liu and Ayse K. Coskun},
+  booktitle = {IEEE International Conference on Cloud Engineering},
+  venue     = {IEEE IC2E},
+  year      = {2024},
+  category  = {AI for Operations},
+  image     = {assets/img/publications/astraea.jpg},
+  url       = {https://zaoxing.github.io/papers/2024/IC2E24_Astraea.pdf},
+  award     = {Best Paper Award}
+}
+
+@inproceedings{incident-agents,
+  title     = {Towards Interactive Research Agents for Internet Incident Investigation},
+  author    = {Yajie Zhou* and Nengneng Yu* and Zaoxing Liu},
+  booktitle = {ACM Workshop on Hot Topics in Networks},
+  venue     = {ACM HotNets},
+  year      = {2023},
+  category  = {AI for Operations},
+  image     = {assets/img/publications/incident-agents.jpg},
+  url       = {https://zaoxing.github.io/papers/2023/HotNets23_Agent.pdf}
+}
+
+@inproceedings{arya,
+  title     = {Arya: Arbitrary Graph Pattern Mining with Decomposition-based Sampling},
+  author    = {Zeying Zhu and Kan Wu and Zaoxing Liu},
+  booktitle = {USENIX Symposium on Networked Systems Design and Implementation},
+  venue     = {USENIX NSDI},
+  year      = {2023},
+  category  = {Graph Mining, Approximate Analytics},
+  image     = {assets/img/publications/arya.jpg},
+  url       = {https://zaoxing.github.io/papers/2023/NSDI23_Arya.pdf},
+  code      = {https://github.com/Froot-NetSys/Arya}
+}
+
+@inproceedings{sketchovsky,
+  title     = {Sketchovsky: Enabling Ensembles of Sketches on Programmable Switches},
+  author    = {Hun Namkung and Zaoxing Liu and Daehyeok Kim and Vyas Sekar and Peter Steenkiste},
+  booktitle = {USENIX Symposium on Networked Systems Design and Implementation},
+  venue     = {USENIX NSDI},
+  year      = {2023},
+  category  = {Network Telemetry, Programmable Networks},
+  image     = {assets/img/publications/sketchovsky.jpg},
+  url       = {https://zaoxing.github.io/papers/2023/NSDI23_Sketchovsky.pdf}
+}
+
+@inproceedings{panakos,
+  title     = {Panakos: Chasing the Tails for Multidimensional Data Streams},
+  author    = {Fuheng Zhao and Punnal Ismail Khan and Divyakant Agrawal and Amr El Abbadi and Arpit Gupta and Zaoxing Liu},
+  booktitle = {International Conference on Very Large Data Bases},
+  venue     = {VLDB},
+  year      = {2023},
+  category  = {Approximate Analytics},
+  image     = {assets/img/publications/panakos.jpg},
+  url       = {https://zaoxing.github.io/papers/2023/VLDB23_Panakos.pdf}
+}
+
+@inproceedings{tulkun,
+  title     = {Beyond a Centralized Verifier: Scaling Data Plane Checking via Distributed, On-Device Verification},
+  author    = {Qiao Xiang and Chenyang Huang and Ridi Wen and Yuxin Wang and Xiwen Fan and Zaoxing Alan Liu and Linghe Kong and Dennis Duan and Franck Le and Wei Sun},
+  booktitle = {ACM SIGCOMM},
+  venue     = {ACM SIGCOMM},
+  year      = {2023},
+  category  = {Programmable Networks},
+  image     = {assets/img/publications/tulkun.jpg},
+  url       = {https://zaoxing.github.io/papers/2023/SIGCOMM23_Tulkun.pdf}
+}
+
+% ---- Earlier work (Boston University, Johns Hopkins, Carnegie Mellon) ----
+
+@inproceedings{heterosketch,
+  title     = {HeteroSketch: Coordinating Network-wide Monitoring in Heterogeneous and Dynamic Networks},
+  author    = {Anup Agarwal and Zaoxing Liu and Srinivasan Seshan},
+  booktitle = {USENIX Symposium on Networked Systems Design and Implementation},
+  venue     = {USENIX NSDI},
+  year      = {2022},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/heterosketch.jpg},
+  url       = {https://zaoxing.github.io/papers/2022/NSDI2022_HeteroSketch.pdf}
+}
+
+@inproceedings{sketchlib,
+  title     = {SketchLib: Enabling Efficient Sketch-based Monitoring on Programmable Switches},
+  author    = {Hun Namkung and Zaoxing Liu and Daehyeok Kim and Vyas Sekar and Peter Steenkiste},
+  booktitle = {USENIX Symposium on Networked Systems Design and Implementation},
+  venue     = {USENIX NSDI},
+  year      = {2022},
+  category  = {Network Telemetry, Programmable Networks},
+  image     = {assets/img/publications/sketchlib.jpg},
+  url       = {https://zaoxing.github.io/papers/2022/NSDI2022_SketchLib.pdf}
+}
+
+@inproceedings{hydra,
+  title     = {Enabling Efficient and General Subpopulation Analytics In Multidimensional Data Streams},
+  author    = {Antonis Manousis and Zhuo Cheng and Ran Ben Basat and Zaoxing Liu and Vyas Sekar},
+  booktitle = {International Conference on Very Large Data Bases},
+  venue     = {VLDB},
+  year      = {2022},
+  category  = {Approximate Analytics, Network Telemetry},
+  image     = {assets/img/publications/hydra.jpg},
+  archivePrefix = {arXiv},
+  eprint    = {2208.04927},
+  url       = {https://zaoxing.github.io/papers/2022/VLDB22_Hydra.pdf}
+}
+
+@inproceedings{delta-sketches,
+  title     = {Flow-Level Loss Detection with Δ-Sketches},
+  author    = {Shir Landau Feibish and Zaoxing Liu and Nikita Ivkin and Xiaoqi Chen and Vladimir Braverman and Jennifer Rexford},
+  booktitle = {ACM SIGCOMM Symposium on SDN Research},
+  venue     = {ACM SOSR},
+  year      = {2022},
+  category  = {Network Telemetry, Programmable Networks},
+  image     = {assets/img/publications/delta-sketches.jpg},
+  url       = {https://zaoxing.github.io/papers/2022/SOSR22_MIDST.pdf}
+}
+
+@inproceedings{jaqen,
+  title     = {Jaqen: A High-Performance Switch-Native Approach for Detecting and Mitigating Volumetric DDoS Attacks with Programmable Switches},
+  author    = {Zaoxing Liu and Hun Namkung and Georgios Nikolaidis and Jeongkeun Lee and Changhoon Kim and Xin Jin and Vladimir Braverman and Minlan Yu and Vyas Sekar},
+  booktitle = {USENIX Security Symposium},
+  venue     = {USENIX Security},
+  year      = {2021},
+  category  = {Security \& Privacy, Programmable Networks},
+  image     = {assets/img/publications/jaqen.jpg},
+  url       = {https://zaoxing.github.io/papers/2021/USENIX_Security21_Jaqen.pdf}
+}
+
+@inproceedings{cocosketch,
+  title     = {CocoSketch: High-Performance Sketch-based Measurement over Arbitrary Partial Key Query},
+  author    = {Yinda Zhang and Zaoxing Liu and Ruixin Wang and Tong Yang and Jizhou Li and Ruijie Miao and Peng Liu and Ruwen Zhang and Junchen Jiang},
+  booktitle = {ACM SIGCOMM},
+  venue     = {ACM SIGCOMM},
+  year      = {2021},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/cocosketch.jpg},
+  url       = {https://zaoxing.github.io/papers/2021/SIGCOMM21-CocoSketch.pdf}
+}
+
+@inproceedings{sketch-error-estimation,
+  title     = {Precise Error Estimation for Sketch-based Flow Measurement},
+  author    = {Peiqing Chen and Yuhan Wu and Tong Yang and Junchen Jiang and Zaoxing Liu},
+  booktitle = {ACM Internet Measurement Conference},
+  venue     = {ACM IMC},
+  year      = {2021},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/sketch-error-estimation.jpg},
+  url       = {https://zaoxing.github.io/papers/2021/IMC21_ErrorEstimation.pdf}
+}
+
+@inproceedings{counter-retrieval,
+  title     = {Telemetry Retrieval Inaccuracy in Programmable Switches: Analysis and Recommendations},
+  author    = {Hun Namkung and Daehyeok Kim and Zaoxing Liu and Vyas Sekar and Peter Steenkiste},
+  booktitle = {ACM SIGCOMM Symposium on SDN Research},
+  venue     = {ACM SOSR},
+  year      = {2021},
+  category  = {Network Telemetry, Programmable Networks},
+  image     = {assets/img/publications/counter-retrieval.jpg},
+  url       = {https://zaoxing.github.io/papers/2021/SOSR21_CounterRetrieval.pdf}
+}
+
+@inproceedings{sketchy-adoption,
+  title     = {Sketchy With a Chance of Adoption: Can Sketch-Based Telemetry Be Ready for Prime Time?},
+  author    = {Zaoxing Liu and Hun Namkung and Anup Agarwal and Antonis Manousis and Peter Steenkiste and Srinivasan Seshan and Vyas Sekar},
+  booktitle = {1st IEEE TaPoPF Workshop (NetSoft)},
+  venue     = {IEEE TaPoPF Workshop (NetSoft)},
+  year      = {2021},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/sketchy-adoption.jpg},
+  archivePrefix = {arXiv},
+  eprint    = {2012.06001},
+  url       = {https://zaoxing.github.io/papers/2021/TaPoPF21_Sketching.pdf},
+  note      = {Open-problem paper}
+}
+
+@inproceedings{secdeep,
+  title     = {SecDeep: Secure and Performant On-device Deep Learning Inference Framework for Mobile and IoT Devices},
+  author    = {Renju Liu and Luis Garcia and Zaoxing Liu and Botong Ou and Mani Srivastava},
+  booktitle = {ACM/IEEE International Conference on Internet of Things Design and Implementation},
+  venue     = {ACM/IEEE IoTDI},
+  year      = {2021},
+  category  = {Systems for AI, Security \& Privacy},
+  image     = {assets/img/publications/secdeep.jpg},
+  url       = {https://zaoxing.github.io/papers/2021/IoTDI21_SecDeep.pdf}
+}
+
+@inproceedings{tea,
+  title     = {TEA: Enabling State-Intensive Network Functions on Programmable Switches},
+  author    = {Daehyeok Kim and Zaoxing Liu and Yibo Zhu and Changhoon Kim and Jeongkeun Lee and Vyas Sekar and Srinivasan Seshan},
+  booktitle = {ACM SIGCOMM},
+  venue     = {ACM SIGCOMM},
+  year      = {2020},
+  category  = {Programmable Networks},
+  image     = {assets/img/publications/tea.jpg},
+  url       = {https://zaoxing.github.io/papers/2020/SIGCOMM20_TEA.pdf}
+}
+
+@inproceedings{joltik,
+  title     = {Joltik: Enabling Energy-Efficient “Future-Proof” Analytics on Low-Power Wide-Area Networks},
+  author    = {Mingran Yang and Junbo Zhang and Akshay Gadre and Zaoxing Liu and Swarun Kumar and Vyas Sekar},
+  booktitle = {ACM International Conference on Mobile Computing and Networking},
+  venue     = {ACM MobiCom},
+  year      = {2020},
+  category  = {Approximate Analytics},
+  image     = {assets/img/publications/joltik.jpg},
+  url       = {https://zaoxing.github.io/papers/2020/MobiCom20_Joltik.pdf}
+}
+
+@inproceedings{lean-algorithms,
+  title     = {Memory-Efficient Performance Monitoring on Programmable Switches with Lean Algorithms},
+  author    = {Zaoxing Liu and Samson Zhou and Ori Rottenstreich and Vladimir Braverman and Jennifer Rexford},
+  booktitle = {SIAM/ACM Symposium on Algorithmic Principles of Computer Systems (co-located with SODA)},
+  venue     = {SIAM/ACM APoCS},
+  year      = {2020},
+  category  = {Network Telemetry, Programmable Networks},
+  image     = {assets/img/publications/lean-algorithms.jpg},
+  archivePrefix = {arXiv},
+  eprint    = {1911.06951},
+  url       = {https://zaoxing.github.io/papers/2020/APoCS20_Lean.pdf}
+}
+
+@inproceedings{interval-queries,
+  title     = {I Know What You Did Last Summer: Network Monitoring using Interval Queries},
+  author    = {Nikita Ivkin and Ran Ben Basat and Zaoxing Liu and Gil Einziger and Roy Friedman and Vladimir Braverman},
+  booktitle = {ACM SIGMETRICS},
+  venue     = {ACM SIGMETRICS},
+  year      = {2020},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/interval-queries.jpg},
+  url       = {https://zaoxing.github.io/papers/2020/SIGMETRICS20_Interval_Query.pdf}
+}
+
+@misc{innetwork-scientific,
+  title     = {Unleashing In-network Computing on Scientific Workloads},
+  author    = {Daehyeok Kim and Ankush Jain and Zaoxing Liu and George Amvrosiadis and Damian Hazen and Bradley Settlemyer and Vyas Sekar},
+  howpublished = {arXiv preprint},
+  year      = {2020},
+  category  = {Programmable Networks, Scientific Computing},
+  image     = {assets/img/publications/innetwork-scientific.jpg},
+  url       = {https://arxiv.org/abs/2009.02457}
+}
+
+@inproceedings{nitrosketch,
+  title     = {NitroSketch: Robust and General Sketch-based Monitoring in Software Switches},
+  author    = {Zaoxing Liu and Ran Ben-Basat and Gil Einziger and Yaron Kassner and Vladimir Braverman and Roy Friedman and Vyas Sekar},
+  booktitle = {ACM SIGCOMM},
+  venue     = {ACM SIGCOMM},
+  year      = {2019},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/nitrosketch.jpg},
+  url       = {https://zaoxing.github.io/papers/2019/SIGCOMM19_NitroSketch.pdf}
+}
+
+@inproceedings{distcache,
+  title     = {DistCache: Provable Load Balancing for Large-Scale Storage Systems with Distributed Caching},
+  author    = {Zaoxing Liu and Zhihao Bai and Zhenming Liu and Xiaozhou Li and Changhoon Kim and Vladimir Braverman and Xin Jin and Ion Stoica},
+  booktitle = {USENIX Conference on File and Storage Technologies},
+  venue     = {USENIX FAST},
+  year      = {2019},
+  category  = {Programmable Networks},
+  image     = {assets/img/publications/distcache.jpg},
+  archivePrefix = {arXiv},
+  eprint    = {1901.08200},
+  url       = {https://zaoxing.github.io/papers/2019/FAST19_DistCache.pdf},
+  award     = {Best Paper Award}
+}
+
+@misc{fl-sketching,
+  title     = {Enhancing the Privacy of Federated Learning with Sketching},
+  author    = {Zaoxing Liu and Tian Li and Virginia Smith and Vyas Sekar},
+  howpublished = {arXiv preprint},
+  year      = {2019},
+  category  = {Security \& Privacy, Systems for AI},
+  image     = {assets/img/publications/fl-sketching.jpg},
+  url       = {https://arxiv.org/abs/1911.01812}
+}
+
+@inproceedings{asap,
+  title     = {ASAP: Fast, Approximate Pattern Mining at Scale},
+  author    = {Anand Iyer* and Zaoxing Liu* and Xin Jin and Shivaram Venkataraman and Vladimir Braverman and Ion Stoica},
+  booktitle = {USENIX Symposium on Operating Systems Design and Implementation},
+  venue     = {USENIX OSDI},
+  year      = {2018},
+  category  = {Graph Mining, Approximate Analytics},
+  image     = {assets/img/publications/asap.jpg},
+  url       = {https://zaoxing.github.io/papers/2018/OSDI18_ASAP.pdf},
+  blog      = {https://blog.acolyer.org/2018/11/07/asap-fast-approximate-graph-pattern-mining-at-scale/},
+  note      = {* Co-first authors}
+}
+
+@inproceedings{graph-mining-hotcloud,
+  title     = {Towards Fast and Scalable Graph Pattern Mining},
+  author    = {Anand Iyer* and Zaoxing Liu* and Xin Jin and Shivaram Venkataraman and Vladimir Braverman and Ion Stoica},
+  booktitle = {USENIX Workshop on Hot Topics in Cloud Computing},
+  venue     = {USENIX HotCloud},
+  year      = {2018},
+  category  = {Graph Mining, Approximate Analytics},
+  image     = {assets/img/publications/graph-mining-hotcloud.jpg},
+  url       = {https://zaoxing.github.io/papers/2018/HotCloud18_Graph.pdf},
+  note      = {* Co-first authors}
+}
+
+@article{nbody-streaming,
+  title     = {Scalable Streaming Tools for Analyzing N-body Simulations: Finding Halos and Investigating Excursion Sets in One Pass},
+  author    = {Nikita Ivkin and Zaoxing Liu and Lin F. Yang and Srinivas Suresh Kumar and Gerard Lemson and Mark Neyrinck and Alexander S. Szalay and Vladimir Braverman and Tamas Budavari},
+  journal   = {Astronomy and Computing},
+  year      = {2018},
+  category  = {Scientific Computing, Approximate Analytics},
+  image     = {assets/img/publications/nbody-streaming.jpg},
+  archivePrefix = {arXiv},
+  eprint    = {1711.00975},
+  url       = {https://zaoxing.github.io/papers/2018/astro_com.pdf}
+}
+
+@article{clique-gap-algorithmica,
+  title     = {New Bounds for the CLIQUE-GAP Problem using Graph Decomposition Theory},
+  author    = {Vladimir Braverman and Zaoxing Liu and Tejasvam Singh and N. V. Vinodchandran and Lin F. Yang},
+  journal   = {Algorithmica},
+  year      = {2017},
+  category  = {Graph Mining},
+  image     = {assets/img/publications/clique-gap-algorithmica.jpg},
+  url       = {https://zaoxing.github.io/papers/2017/alg17.pdf},
+  note      = {Alphabetical author order}
+}
+
+@inproceedings{univmon,
+  title     = {One Sketch to Rule Them All: Rethinking Network Flow Monitoring with UnivMon},
+  author    = {Zaoxing Liu and Antonis Manousis and Greg Vorsanger and Vyas Sekar and Vladimir Braverman},
+  booktitle = {ACM SIGCOMM},
+  venue     = {ACM SIGCOMM},
+  year      = {2016},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/univmon.jpg},
+  url       = {https://zaoxing.github.io/papers/2016/SIGCOMM16_UnivMon.pdf},
+  award     = {Selected as a plenary talk (“Best of Theory”) at ACM STOC 2018}
+}
+
+@inproceedings{risc-monitoring,
+  title     = {Enabling a “RISC” Approach for Software-Defined Monitoring using Universal Streaming},
+  author    = {Zaoxing Liu and Greg Vorsanger and Vladimir Braverman and Vyas Sekar},
+  booktitle = {ACM Workshop on Hot Topics in Networks},
+  venue     = {ACM HotNets},
+  year      = {2015},
+  category  = {Network Telemetry},
+  image     = {assets/img/publications/risc-monitoring.jpg},
+  url       = {https://zaoxing.github.io/papers/2015/HotNets15.pdf},
+  award     = {Best Poster Award at the AT\&T Research Summit 2016}
+}
+
+@inproceedings{halo-finders,
+  title     = {Streaming Algorithms for Halo Finders},
+  author    = {Zaoxing Liu and Nikita Ivkin and Lin F. Yang and Mark Neyrinck and Gerard Lemson and Alexander S. Szalay and Vladimir Braverman and Tamas Budavari and Randal Burns and Xin Wang},
+  booktitle = {IEEE International Conference on e-Science},
+  venue     = {IEEE eScience},
+  year      = {2015},
+  category  = {Scientific Computing, Approximate Analytics},
+  image     = {assets/img/publications/halo-finders.jpg},
+  url       = {https://zaoxing.github.io/papers/2015/eScience15_Halo.pdf}
+}
+
+@inproceedings{clique-gap-mfcs,
+  title     = {New Bounds for the CLIQUE-GAP Problem using Graph Decomposition Theory},
+  author    = {Vladimir Braverman and Zaoxing Liu and Tejasvam Singh and N. V. Vinodchandran and Lin F. Yang},
+  booktitle = {International Symposium on Mathematical Foundations of Computer Science},
+  venue     = {MFCS},
+  year      = {2015},
+  category  = {Graph Mining},
+  image     = {assets/img/publications/clique-gap-mfcs.jpg},
+  url       = {https://zaoxing.github.io/papers/2015/MFCS15.pdf},
+  note      = {Alphabetical author order}
+}
